@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "url": "/news/gta-6-first-patch-01-002-002",
+      "title": "GTA 6 Gets Its First Real Patch",
+      "date": "November 28, 2026",
+      "badge": "Rockstar",
+      "badgeClass": "badge--official",
+      "cat": "rockstar",
+      "deck": "Rockstar pushed the first update since launch on November 23. Crashes, a shaky autosave, phone calls that never rang and a Wanted Level that would not let go are fixed. The frame rate is not in the notes.",
+      "image": "/assets/images/weightlifting-gta-6-activity-01-wide.jpg",
+      "imageAlt": "A man on a bench press at an outdoor beach gym in Vice City, palm trees and Art Deco hotels behind him, in official GTA 6 imagery",
+      "imagePosition": "center 50%",
+      "thumb": "FIX",
+      "featured": false
+    },
+    {
       "url": "/news/gta-6-out-now",
       "title": "Leonida Is Open: GTA VI Is Out",
       "date": "November 20, 2026",

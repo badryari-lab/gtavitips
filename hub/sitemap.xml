@@ -112,6 +112,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://gtavitips.com/news/gta-6-first-patch-01-002-002</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://gtavitips.com/news/gta-6-out-now</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -443,7 +449,7 @@
   </url>
   <url>
     <loc>https://gtavitips.com/faq/gta-6-download-size</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -515,7 +521,7 @@
   </url>
   <url>
     <loc>https://gtavitips.com/faq/how-long-will-gta-6-take-to-download</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

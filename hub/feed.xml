@@ -6,7 +6,14 @@
     <atom:link href="https://gtavitips.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>GTA 6 news and intel from official Rockstar sources. Characters, vehicles, locations, and everything moving in Leonida.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 20 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>GTA 6 Gets Its First Real Patch</title>
+      <link>https://gtavitips.com/news/gta-6-first-patch-01-002-002</link>
+      <guid isPermaLink="true">https://gtavitips.com/news/gta-6-first-patch-01-002-002</guid>
+      <pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
+      <description>Rockstar pushed the first update since launch on November 23. Crashes, a shaky autosave, phone calls that never rang and a Wanted Level that would not let go are fixed. The frame rate is not in the notes.</description>
+    </item>
     <item>
       <title>Leonida Is Open: GTA VI Is Out</title>
       <link>https://gtavitips.com/news/gta-6-out-now</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://gtavitips.com/news/brands-of-vice-city</guid>
       <pubDate>Wed, 01 Apr 2026 12:00:00 +0000</pubDate>
       <description>50 confirmed brands. Every product category. The brand ecosystem is Vice City's self-portrait. Here is what it says.</description>
-    </item>
-    <item>
-      <title>The Criminal Economy of Vice City: How It Works</title>
-      <link>https://gtavitips.com/news/gta-6-criminal-economy-vice-city</link>
-      <guid isPermaLink="true">https://gtavitips.com/news/gta-6-criminal-economy-vice-city</guid>
-      <pubDate>Wed, 01 Apr 2026 12:00:00 +0000</pubDate>
-      <description>Product enters at Port Gellhorn. It moves through the OMG corridor. It distributes through Real Dimez and San 4 San. Money comes back clean.</description>
     </item>
   </channel>
 </rss>
