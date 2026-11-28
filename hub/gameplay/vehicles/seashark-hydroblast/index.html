@@ -7,6 +7,7 @@
   <meta property="og:type" content="article"><meta property="og:title" content="Seashark Hydroblast | GTA 6 Vehicle | GTAVITIPS">
   <meta property="og:description" content="Seashark Hydroblast in GTA 6, also listed as the Seashark. Personal watercraft / jet ski. The Vice City beach and Keys water toy.">
   <meta property="og:url" content="https://gtavitips.com/gameplay/vehicles/seashark-hydroblast">
+  <meta property="og:image" content="https://gtavitips.com/assets/images/seashark-hydroblast-gta-6-vehicle-01.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://gtavitips.com/gameplay/vehicles/seashark-hydroblast">
   <script>
@@ -205,6 +206,19 @@
     .vehicle-hero__h1 span { color: var(--blue); }
     .vehicle-hero__sub { font-size: 15px; color: var(--t2); max-width: 560px; line-height: 1.65; }
     .vehicle-hero__sub strong { color: var(--t1); font-weight: 600; }
+
+    .entry-gallery__item.vehicle-photo__btn { padding: 56.25% 0 0; background: var(--bg-3); cursor: zoom-in; font: inherit; color: inherit; }
+    .vehicle-photo__btn img { transition: transform .3s; }
+    .vehicle-photo__btn:hover img, .vehicle-photo__btn:focus-visible img { transform: scale(1.04); }
+    .vehicle-photo__btn:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+    .vehicle-lightbox { border: none; padding: 0; background: transparent; max-width: min(1400px, 94vw); max-height: 92vh; overflow: visible; }
+    .vehicle-lightbox::backdrop { background: rgba(11,10,8,.88); }
+    .vehicle-lightbox img { display: block; max-width: 100%; max-height: 92vh; width: auto; height: auto; border-radius: var(--r); }
+    .vehicle-lightbox__close { position: absolute; top: -14px; right: -14px; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--border-b); background: var(--bg-2); color: var(--t1); font-size: 20px; line-height: 1; cursor: pointer; }
+    .vehicle-lightbox__close:hover { color: var(--blue); }
+    @media (max-width: 768px) {
+      .vehicle-lightbox__close { top: 8px; right: 8px; }
+    }
 </style>
   <script src="https://analytics.ahrefs.com/analytics.js" data-key="pD7Vauft0hzSQar6tj+hBg" async></script>
 </head>
@@ -295,7 +309,7 @@
 
   <div class="page">
     <div class="wrap">
-      <div class="dossier dossier--stat-only">
+      <div class="dossier">
         <div class="dossier__left">
           <div class="stat-block" role="list" aria-label="Vehicle stats">
             <div class="stat-block__item" role="listitem">
@@ -313,6 +327,11 @@
               <div class="stat-block__val">Jet Propulsion</div>
               <div class="stat-block__sub">No propeller. Jet pump propulsion. The personal watercraft configuration.</div>
             </div>
+          </div>
+        </div>
+        <div class="dossier__right">
+          <div class="entry-gallery">
+            <button type="button" class="entry-gallery__item vehicle-photo__btn" aria-label="Enlarge photo" onclick="document.getElementById('vehicle-lightbox').showModal()"><img src="/assets/images/seashark-hydroblast-gta-6-vehicle-01.jpg" alt="A Seashark Hydroblast jet ski carving through a Vice City canal past a boatyard crane, GTA 6" width="1920" height="1080" loading="lazy"></button>
           </div>
         </div>
       </div>
@@ -363,6 +382,11 @@
       </div>
     </div>
   </main>
+
+  <dialog class="vehicle-lightbox" id="vehicle-lightbox" aria-label="A Seashark Hydroblast jet ski carving through a Vice City canal past a boatyard crane, GTA 6" onclick="if(event.target===this)this.close()">
+    <img src="/assets/images/seashark-hydroblast-gta-6-vehicle-01.jpg" alt="A Seashark Hydroblast jet ski carving through a Vice City canal past a boatyard crane, GTA 6" width="1920" height="1080" loading="lazy">
+    <button type="button" class="vehicle-lightbox__close" aria-label="Close" onclick="this.closest('dialog').close()">&times;</button>
+  </dialog>
 
   <footer class="footer" role="contentinfo">
     <div class="wrap">

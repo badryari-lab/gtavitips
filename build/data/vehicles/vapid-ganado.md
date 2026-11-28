@@ -20,6 +20,12 @@
     "width": "1920",
     "height": "1080"
   },
+  "photo": {
+    "src": "/assets/images/vapid-ganado-gta-6-vehicle-01.jpg",
+    "alt": "Jason driving the '70 Vapid Ganado Retro Build in yellow with red stripes along a seawall road, GTA 6",
+    "width": "1920",
+    "height": "1080"
+  },
   "statBlock": [
     {
       "key": "Type",

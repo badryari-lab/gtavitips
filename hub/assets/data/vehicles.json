@@ -277,6 +277,20 @@
           "color": "#ff6b6b",
           "name": "'70 Vapid Ganado",
           "desc": "Jason's well-worn coupe pickup. The Ultimate Edition Retro Build makes it yellow and red."
+        },
+        {
+          "url": "/gameplay/vehicles/declasse-20-impaler",
+          "label": "Sedan",
+          "color": "#60a5fa",
+          "name": "Declasse '20 Impaler",
+          "desc": "Full-size sedan, everywhere in Vice City."
+        },
+        {
+          "url": "/gameplay/vehicles/willard-92-grouse",
+          "label": "Sedan",
+          "color": "#60a5fa",
+          "name": "Willard '92 Grouse",
+          "desc": "A plain nineties sedan."
         }
       ]
     },
@@ -382,6 +396,20 @@
           "color": "#84cc16",
           "name": "'67 Vapid Dominator Buggy",
           "desc": "A '67 muscle car on tractor tires. Mud Club build, Paradise Garage included. Ultimate Edition."
+        },
+        {
+          "url": "/gameplay/vehicles/bf-77-bandito",
+          "label": "Off-Road",
+          "color": "#84cc16",
+          "name": "BF '77 Bandito",
+          "desc": "One seat, a roll cage and mud."
+        },
+        {
+          "url": "/gameplay/vehicles/karin-allander",
+          "label": "SUV",
+          "color": "#fcd34d",
+          "name": "Karin Allander",
+          "desc": "Compact SUV for the suburbs."
         }
       ]
     },
@@ -431,6 +459,27 @@
           "color": "#818cf8",
           "name": "Western Nightblade",
           "desc": "Chopper. Final Chapter territory."
+        },
+        {
+          "url": "/gameplay/vehicles/dinka-72-enduro",
+          "label": "Off-Road",
+          "color": "#84cc16",
+          "name": "Dinka '72 Enduro",
+          "desc": "A 1970s trail bike. Road or dirt."
+        },
+        {
+          "url": "/gameplay/vehicles/maibatsu-manchez",
+          "label": "Off-Road",
+          "color": "#84cc16",
+          "name": "Maibatsu Manchez",
+          "desc": "The modern answer. Lighter, built for mud."
+        },
+        {
+          "url": "/gameplay/vehicles/lcc-avarus",
+          "label": "Chopper",
+          "color": "#818cf8",
+          "name": "LCC Avarus",
+          "desc": "Long fork, low seat, loud."
         }
       ]
     },
@@ -480,6 +529,20 @@
           "color": "#94a3b8",
           "name": "Interstate Benson",
           "desc": "Commercial delivery vehicle."
+        },
+        {
+          "url": "/gameplay/vehicles/declasse-98-burrito",
+          "label": "Van",
+          "color": "#a78bfa",
+          "name": "Declasse '98 Burrito",
+          "desc": "The big cargo van."
+        },
+        {
+          "url": "/gameplay/vehicles/vapid-speedo",
+          "label": "Van",
+          "color": "#a78bfa",
+          "name": "Vapid Speedo",
+          "desc": "The smaller, newer van. Half the trades in Vice City drive one."
         }
       ]
     },
@@ -655,6 +718,13 @@
           "color": "#0284c7",
           "name": "Shitzu Squalo",
           "desc": "Pink and blue cabin cruiser at Washington Beach. Weapons crate aboard. Ultimate Edition."
+        },
+        {
+          "url": "/gameplay/vehicles/lure-predator-l35p",
+          "label": "Boat",
+          "color": "#0284c7",
+          "name": "Lure Predator L35P",
+          "desc": "Centre-console fishing boat."
         }
       ]
     }

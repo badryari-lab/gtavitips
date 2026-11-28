@@ -1091,7 +1091,7 @@
   </url>
   <url>
     <loc>https://gtavitips.com/gameplay/vehicles/grotti-cheetah</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1211,7 +1211,7 @@
   </url>
   <url>
     <loc>https://gtavitips.com/gameplay/vehicles/invetero-coquette-d10</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1277,7 +1277,7 @@
   </url>
   <url>
     <loc>https://gtavitips.com/gameplay/vehicles/vapid-stanier</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1361,13 +1361,13 @@
   </url>
   <url>
     <loc>https://gtavitips.com/gameplay/vehicles/maibatsu-97-penumbra-ff</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://gtavitips.com/gameplay/vehicles/maibatsu-sanchez</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1415,13 +1415,13 @@
   </url>
   <url>
     <loc>https://gtavitips.com/gameplay/vehicles/benefactor-schafter-v12</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://gtavitips.com/gameplay/vehicles/schyster-pmp-700</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1493,7 +1493,7 @@
   </url>
   <url>
     <loc>https://gtavitips.com/gameplay/vehicles/seashark-hydroblast</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2552,19 +2552,19 @@
   </url>
   <url>
     <loc>https://gtavitips.com/gameplay/vehicles/shitzu-squalo</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://gtavitips.com/gameplay/vehicles/vapid-dominator-buggy</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://gtavitips.com/gameplay/vehicles/vapid-ganado</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3633,6 +3633,66 @@
   <url>
     <loc>https://gtavitips.com/gameplay/brands/airemu</loc>
     <lastmod>2026-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://gtavitips.com/gameplay/vehicles/bf-77-bandito</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://gtavitips.com/gameplay/vehicles/declasse-20-impaler</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://gtavitips.com/gameplay/vehicles/declasse-98-burrito</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://gtavitips.com/gameplay/vehicles/dinka-72-enduro</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://gtavitips.com/gameplay/vehicles/karin-allander</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://gtavitips.com/gameplay/vehicles/lcc-avarus</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://gtavitips.com/gameplay/vehicles/lure-predator-l35p</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://gtavitips.com/gameplay/vehicles/maibatsu-manchez</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://gtavitips.com/gameplay/vehicles/vapid-speedo</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://gtavitips.com/gameplay/vehicles/willard-92-grouse</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

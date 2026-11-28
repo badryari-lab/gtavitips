@@ -8,12 +8,18 @@
     "title": "Invetero Coquette D10 Location | GTA 6 Vehicle | GTAVITIPS",
     "description": "Invetero Coquette D10 in GTA 6: where to find it on Waxman Island and in Capri, how to steal it for Randy's Wish List, and the car behind it.",
     "ogDescription": "Invetero Coquette D10 in GTA 6: where to find it on Waxman Island and in Capri, how to steal it for Randy's Wish List, and the car behind it.",
-    "ogImagePlaceholder": "invetero-coquette-d10-gta-6-vehicle.jpg",
+    "ogImage": "https://gtavitips.com/assets/images/invetero-coquette-d10-gta-6-vehicle-01.jpg",
     "jsonLdHeadline": "Invetero Coquette D10 - GTA 6 Vehicle",
     "jsonLdDescription": "Invetero Coquette D10 in GTA 6: where to find it on Waxman Island and in Capri, how to steal it for Randy's Wish List, and the car behind it.",
-    "dateModified": "2026-11-22"
+    "dateModified": "2026-11-27"
   },
   "heroSubtitle": "American sports car. **The Coquette D10 carries the domestic performance argument into a [Vice City](/gameplay/locations/vice-city) market that largely drives European and Japanese exotics.**",
+  "photo": {
+    "src": "/assets/images/invetero-coquette-d10-gta-6-vehicle-01.jpg",
+    "alt": "A black Invetero Coquette D10 seen from behind on a Vice City street, rental scooters on the kerb, GTA 6",
+    "width": "1920",
+    "height": "1080"
+  },
   "statBlock": [
     {
       "key": "Brand",

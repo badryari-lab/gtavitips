@@ -20,6 +20,12 @@
     "width": "3840",
     "height": "2160"
   },
+  "photo": {
+    "src": "/assets/images/vapid-stanier-gta-6-vehicle-01.jpg",
+    "alt": "'55 Vapid Stanier driving through Vice City at night, GTA 6",
+    "width": "3840",
+    "height": "2160"
+  },
   "statBlock": [
     {
       "key": "Type",

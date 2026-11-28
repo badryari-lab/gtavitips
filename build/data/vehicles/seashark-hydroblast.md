@@ -8,11 +8,18 @@
     "title": "Seashark Hydroblast | GTA 6 Vehicle | GTAVITIPS",
     "description": "Seashark Hydroblast in GTA 6, also listed as the Seashark. Personal watercraft / jet ski. The Vice City beach and Keys water toy.",
     "ogDescription": "Seashark Hydroblast in GTA 6, also listed as the Seashark. Personal watercraft / jet ski. The Vice City beach and Keys water toy.",
+    "ogImage": "https://gtavitips.com/assets/images/seashark-hydroblast-gta-6-vehicle-01.jpg",
     "jsonLdHeadline": "Seashark Hydroblast - GTA 6 Vehicle",
     "jsonLdDescription": "The Seashark Hydroblast is a personal watercraft in GTA 6 Leonida. Jet ski for Vice City beach and Keys.",
     "dateModified": "2026-11-27"
   },
   "heroSubtitle": "The jet ski. **The [Vice City](/gameplay/locations/vice-city) beachfront rental, the [Keys](/gameplay/locations/leonida-keys) tourist activity, and the watercraft that needs no dock, no slip, and no experience to operate at speed.**",
+  "photo": {
+    "src": "/assets/images/seashark-hydroblast-gta-6-vehicle-01.jpg",
+    "alt": "A Seashark Hydroblast jet ski carving through a Vice City canal past a boatyard crane, GTA 6",
+    "width": "1920",
+    "height": "1080"
+  },
   "statBlock": [
     {
       "key": "Brand",

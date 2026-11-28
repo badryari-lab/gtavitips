@@ -8,12 +8,18 @@
     "title": "Maibatsu Sanchez | GTA 6 Vehicle | GTAVITIPS",
     "description": "Maibatsu Sanchez in GTA 6. Yamaha/Honda dirt bike. Vice County off-road two-wheel.",
     "ogDescription": "Maibatsu Sanchez in GTA 6. Yamaha/Honda dirt bike. Vice County off-road two-wheel.",
-    "ogImagePlaceholder": "maibatsu-sanchez-gta-6-vehicle.jpg",
+    "ogImage": "https://gtavitips.com/assets/images/maibatsu-sanchez-gta-6-vehicle-01.jpg",
     "jsonLdHeadline": "Maibatsu Sanchez - GTA 6 Vehicle",
     "jsonLdDescription": "The Maibatsu Sanchez is a dirt bike in GTA 6 Leonida. Based on the Yamaha WR / Honda CRF.",
-    "dateModified": "2026-02-01"
+    "dateModified": "2026-11-27"
   },
   "heroSubtitle": "The dirt bike. **Light, tall, and capable on the [Vice County](/gameplay/locations/vice-county) surfaces that road motorcycles cannot access.**",
+  "photo": {
+    "src": "/assets/images/maibatsu-sanchez-gta-6-vehicle-01.jpg",
+    "alt": "Two riders on a red Maibatsu Sanchez dirt bike in a sunny back lot, GTA 6",
+    "width": "1920",
+    "height": "1080"
+  },
   "statBlock": [
     {
       "key": "Brand",

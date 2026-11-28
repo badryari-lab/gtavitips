@@ -47,8 +47,50 @@ const VEHICLE_HERO_CSS_PHOTO = `
     [data-theme="light"] .vehicle-hero__overlay { background: linear-gradient(to top, var(--bg) 0%, rgba(236,228,211,.6) 55%, rgba(236,228,211,0) 100%); }
 ${VEHICLE_HERO_CSS_SHARED}`;
 
+// Optional `photo` (Badr's own in-game captures, Nov 27 2026): shown in the
+// dossier's right column beside the stat block (the existing gallery slot),
+// click to enlarge in a native <dialog>. Not a hero: the hero stays the
+// gradient fallback. No caption or label (secondary photos carry none).
+const VEHICLE_PHOTO_CSS = `
+    .entry-gallery__item.vehicle-photo__btn { padding: 56.25% 0 0; background: var(--bg-3); cursor: zoom-in; font: inherit; color: inherit; }
+    .vehicle-photo__btn img { transition: transform .3s; }
+    .vehicle-photo__btn:hover img, .vehicle-photo__btn:focus-visible img { transform: scale(1.04); }
+    .vehicle-photo__btn:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+    .vehicle-lightbox { border: none; padding: 0; background: transparent; max-width: min(1400px, 94vw); max-height: 92vh; overflow: visible; }
+    .vehicle-lightbox::backdrop { background: rgba(11,10,8,.88); }
+    .vehicle-lightbox img { display: block; max-width: 100%; max-height: 92vh; width: auto; height: auto; border-radius: var(--r); }
+    .vehicle-lightbox__close { position: absolute; top: -14px; right: -14px; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--border-b); background: var(--bg-2); color: var(--t1); font-size: 20px; line-height: 1; cursor: pointer; }
+    .vehicle-lightbox__close:hover { color: var(--blue); }
+    @media (max-width: 768px) {
+      .vehicle-lightbox__close { top: 8px; right: 8px; }
+    }
+`;
+
+// Renders the stat block with the photo in the existing gallery column, then
+// turns that gallery item into a button that opens the lightbox.
+function renderStatBlockWithPhoto(statBlock, photo) {
+  const html = renderStatBlock(statBlock, [photo]);
+  const item = '<div class="entry-gallery__item"><img ';
+  if (!html.includes(item)) throw new Error('vehicles: gallery markup changed, photo button not applied');
+  const start = html.indexOf(item);
+  const imgEnd = html.indexOf('>', start + item.length) + 1;
+  const close = '</div>';
+  if (html.slice(imgEnd, imgEnd + close.length) !== close) throw new Error('vehicles: unexpected gallery item markup');
+  const open = `<button type="button" class="entry-gallery__item vehicle-photo__btn" aria-label="Enlarge photo" onclick="document.getElementById('vehicle-lightbox').showModal()"><img `;
+  return html.slice(0, start) + open + html.slice(start + item.length, imgEnd) + '</button>' + html.slice(imgEnd + close.length);
+}
+
+function renderLightbox(photo) {
+  if (!photo) return '';
+  return `  <dialog class="vehicle-lightbox" id="vehicle-lightbox" aria-label="${photo.alt}" onclick="if(event.target===this)this.close()">
+    <img src="${photo.src}" alt="${photo.alt}" width="${photo.width}" height="${photo.height}" loading="lazy">
+    <button type="button" class="vehicle-lightbox__close" aria-label="Close" onclick="this.closest('dialog').close()">&times;</button>
+  </dialog>
+`;
+}
+
 function render(entry) {
-  const { slug, titleParts, seo, heroSubtitle, heroImage, statBlock, gallery, connections, sidebarDatabase, sidebarExplore } = entry;
+  const { slug, titleParts, seo, heroSubtitle, heroImage, photo, statBlock, gallery, connections, sidebarDatabase, sidebarExplore } = entry;
   const canonical = `https://gtavitips.com/gameplay/vehicles/${slug}`;
   const h1 = titleParts.length > 1 ? `${titleParts[0]} <span>${titleParts[1]}</span>` : titleParts[0];
 
@@ -68,11 +110,11 @@ function render(entry) {
       dateModified: seo.dateModified,
       publisher: { '@type': 'Organization', name: 'GTAVITIPS', url: 'https://gtavitips.com' },
     },
-    extraCss: heroImage ? VEHICLE_HERO_CSS_PHOTO : VEHICLE_HERO_CSS_NO_PHOTO,
+    extraCss: (heroImage ? VEHICLE_HERO_CSS_PHOTO : VEHICLE_HERO_CSS_NO_PHOTO) + (photo ? VEHICLE_PHOTO_CSS : ''),
   });
 
   const heroBackground = heroImage
-    ? `<img src="${heroImage.src}" alt="${heroImage.alt}" width="${heroImage.width}" height="${heroImage.height}" loading="eager" class="vehicle-hero__bg-img">`
+    ? `<img src="${heroImage.src}" alt="${heroImage.alt}" width="${heroImage.width}" height="${heroImage.height}" loading="eager" class="vehicle-hero__bg-img"${heroImage.position ? ` style="object-position: ${heroImage.position}"` : ""}>`
     : `<div class="vehicle-hero__bg-graphic" aria-hidden="true">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M12 3v7M4.2 16.5l6.2-3.2M19.8 16.5l-6.2-3.2"/></svg>
     </div>`;
@@ -93,7 +135,7 @@ function render(entry) {
 
   const dossier = `  <div class="page">
     <div class="wrap">
-${renderStatBlock(statBlock, gallery)}
+${photo ? renderStatBlockWithPhoto(statBlock, photo) : renderStatBlock(statBlock, gallery)}
     </div>
   </div>
 `;
@@ -122,7 +164,9 @@ ${renderSidebar('Vehicle Database', sidebarDatabase, sidebarExplore)}
   </main>
 `;
 
-  return [head, renderNavAndSearch(), hero, dossier, main, FOOTER_HTML, SHARED_SCRIPT, COOKIE_BANNER_BLOCK].join('\n');
+  const parts = [head, renderNavAndSearch(), hero, dossier, main];
+  if (photo) parts.push(renderLightbox(photo));
+  return [...parts, FOOTER_HTML, SHARED_SCRIPT, COOKIE_BANNER_BLOCK].join('\n');
 }
 
 // renderBlock is re-exported so build.js can turn a data file's Markdown body

@@ -20,6 +20,12 @@
     "width": "1920",
     "height": "1080"
   },
+  "photo": {
+    "src": "/assets/images/shitzu-squalo-gta-6-vehicle-01.jpg",
+    "alt": "Shitzu Squalo in its pink and blue palm-leaf livery cruising past the Vice City skyline at dusk, GTA 6",
+    "width": "1920",
+    "height": "1080"
+  },
   "statBlock": [
     {
       "key": "Type",

@@ -20,6 +20,12 @@
     "width": "1920",
     "height": "1080"
   },
+  "photo": {
+    "src": "/assets/images/vapid-dominator-buggy-gta-6-vehicle-01.jpg",
+    "alt": "'67 Vapid Dominator Buggy throwing mud on a flooded backwoods trail, roof lamps up front, GTA 6",
+    "width": "1920",
+    "height": "1080"
+  },
   "statBlock": [
     {
       "key": "Type",

@@ -8,12 +8,18 @@
     "title": "Benefactor Schafter V12 | GTA 6 Vehicle | GTAVITIPS",
     "description": "Benefactor Schafter V12 in GTA 6. Mercedes-AMG S63 profile. The performance variant of the Schafter executive lineup.",
     "ogDescription": "Benefactor Schafter V12 in GTA 6. Mercedes-AMG S63 profile. The performance variant of the Schafter executive lineup.",
-    "ogImagePlaceholder": "benefactor-schafter-v12-gta-6-vehicle.jpg",
+    "ogImage": "https://gtavitips.com/assets/images/benefactor-schafter-v12-gta-6-vehicle-01.jpg",
     "jsonLdHeadline": "Benefactor Schafter V12 - GTA 6 Vehicle",
     "jsonLdDescription": "The Benefactor Schafter V12 is a performance executive sedan in GTA 6. Based on the Mercedes-AMG S63.",
-    "dateModified": "2026-02-01"
+    "dateModified": "2026-11-27"
   },
   "heroSubtitle": "The performance executive sedan. **The AMG treatment applied to the S-Class: the same exterior, significantly more speed, and the specific sound that a V12 makes when the executive decides the journey needs to be shorter.**",
+  "photo": {
+    "src": "/assets/images/benefactor-schafter-v12-gta-6-vehicle-01.jpg",
+    "alt": "A black Benefactor Schafter V12 sedan at a sunny Vice City junction under a Downtown and Beaches sign, GTA 6",
+    "width": "1920",
+    "height": "1080"
+  },
   "statBlock": [
     {
       "key": "Brand",

@@ -20,6 +20,12 @@
     "width": "3840",
     "height": "2160"
   },
+  "photo": {
+    "src": "/assets/images/grotti-cheetah-gta-6-vehicle-01.jpg",
+    "alt": "'95 Grotti Cheetah parked outside a Ocean Beach tower in GTA 6",
+    "width": "3840",
+    "height": "2160"
+  },
   "statBlock": [
     {
       "key": "Type",
