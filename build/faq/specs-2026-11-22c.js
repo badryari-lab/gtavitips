@@ -46,11 +46,12 @@ module.exports = [
 },
 {
   slug: 'gta-6-patch-notes', q: 'Is There a GTA 6 Patch, and What Are the Known Issues?', h1: 'GTA 6 Patch Notes and Known Issues',
-  desc: 'GTA 6 has had no update since launch. The current version, the fixes Rockstar Support gives for audio desync and BuckMe limits, and the crashes players report.',
+  desc: 'GTA 6 got its first patch on November 23 with seven fixes. The current version, Rockstar Support fixes for audio desync and BuckMe, and reported crashes.',
   source: RS,
-  answer: [`<strong>No patch since launch.</strong> The current version is 01.002.001, which landed on November 16, three days before release. Rockstar has not published patch notes for it or for the update before it, and has not announced the next one.`,
-    `What Rockstar has done is answer the common problems on its support site. Those fixes come first. After them, the problems players and the press report that Rockstar has not confirmed.`,
+  answer: [`<strong>One patch since launch.</strong> The current version is 01.002.002, out on November 23. Rockstar's notes list seven fixes: crashes, weather that stayed the same for long stretches, autosave, phone calls that never came through (story calls included), a Wanted Level you could not shake, the deadlift bar in the gym, and partners who kept the bags instead of handing them over for the fence. Nothing on frame rate. ${X(SUP('sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s'), 'Rockstar Support')}`,
+    `Rockstar has not announced the next update. On top of the patch, its support site answers the common problems. Those fixes come first below. After them, the problems players and the press report that Rockstar has not confirmed.`,
     { table: { title: 'Updates So Far', head: ['Version', 'Date', 'Download Size', 'Patch Notes'], rows: [
+      ['01.002.002', 'November 23, 2026', 'About 600 MB on PS5, about 1.6 GB on Xbox Series X|S', `Seven fixes, ${X(SUP('sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s'), 'Rockstar Support')}`],
       ['01.002.001', 'November 16, 2026', 'About 600 MB on PS5, about 1.6 GB on Xbox Series X|S', 'None published'],
       ['01.002.000', 'November 13, 2026', 'About 1.1 GB on PS5, about 2.2 GB on Xbox Series X|S', 'None published'],
     ] } },
@@ -65,13 +66,13 @@ module.exports = [
     `Lost money or progress after a crash? The game autosaves mostly after bigger missions. Save by hand before you try anything risky. How saving works: ${L('/faq/gta-6-save-system', 'the save system')}.`],
   related: [
     { q: 'How do you fix error CE-108255-1 on PS5?', html: 'Rockstar has not addressed it. Players report the crash, sometimes at the same point in the story. Some got past it by switching the PS5 resolution from Manual to 1080p; clearing the cache or reinstalling did not help others. If it keeps happening, PlayStation support is the next stop.', source: 'Reported by players and the press', badge: 'Reported' },
-    { q: 'Does GTA 6 crash on Xbox?', html: 'Some Xbox Series X players report repeated crashes, in the prologue or after 15 to 20 minutes. No common cause has turned up and Rockstar has not commented.', source: 'Reported by players and the press', badge: 'Reported' },
+    { q: 'Does GTA 6 crash on Xbox?', html: 'Some Xbox Series X players report repeated crashes, in the prologue or after 15 to 20 minutes. No common cause has turned up. The November 23 patch fixed several crashes, but Rockstar has not said which.', source: 'Reported by players and the press', badge: 'Reported' },
     { q: 'Why does GTA 6 drop frames?', html: 'On a base PS5 and on Xbox Series S the frame rate dips under 30 in busy scenes. That is how the game runs on that hardware, not a bug, and no fix has been promised.', source: 'Digital Foundry', badge: 'Reported' },
-    { q: 'Is a big patch coming on November 25?', html: 'Not that Rockstar has said. The post going around about a November 25 patch has no Rockstar source behind it.', source: RS },
+    { q: 'When is the next GTA 6 update?', html: 'Rockstar has not said. Version numbers going around for the next patch have no Rockstar source behind them.', source: RS },
   ],
   more: ['gta-6-save-system', 'how-long-will-gta-6-take-to-download', 'what-time-does-gta-6-unlock'],
-  card: { label: 'Current Version', big: '01.002.001', sub: 'No update since launch' },
+  card: { label: 'Current Version', big: '01.002.002', sub: 'Seven fixes, November 23' },
   intel: [OUT],
-  index: { section: 'gameplay', q: 'Is there a GTA 6 patch?', short: 'Not since launch. The current version is 01.002.001 from November 16, with no patch notes. Rockstar Support covers audio desync, BuckMe limits, error codes and install problems.' },
+  index: { section: 'gameplay', q: 'Is there a GTA 6 patch?', short: 'Yes, one since launch: 01.002.002 on November 23, with seven fixes from Rockstar (crashes, autosave, phone calls, Wanted Level and more). Rockstar Support also covers audio desync, BuckMe limits, error codes and install problems.' },
 },
 ];
