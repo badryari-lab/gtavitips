@@ -4,6 +4,8 @@
 // (UFO hour, whether the Eclipse can be kept, the dog's treasure). Guides are never named.
 // Patches: Rockstar Support is the primary source and is credited and linked (all five articles opened and read
 // Nov 22 2026). No title update since launch and no patch notes from Rockstar for the two pre-launch updates.
+// Nov 30 2026: second post-launch update, Rockstar Support "GTAVI Title Update 930.087.001 Notes" (read in full);
+// console version 01.003.000 (PS5) / 1.0.3.0 (Xbox) and sizes come from the press (Reported).
 // Problems only the press reports carry a Reported badge; Digital Foundry may be credited for its technical tests.
 const OUT = ['/news/gta-6-out-now', 'Leonida Is Open: GTA VI Is Out'];
 const L = (href, txt) => `<a href="${href}" style="color:var(--blue)">${txt}</a>`;
@@ -11,6 +13,7 @@ const X = (href, txt) => `<a href="${href}" style="color:var(--blue)" target="_b
 const G = 'GTA VI, in-game';
 const RS = 'Rockstar Support';
 const SUP = id => `https://support.rockstargames.com/articles/${id}`;
+const TU3 = SUP('2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s');
 module.exports = [
 {
   slug: 'gta-6-easter-eggs', q: 'What Are the Best GTA 6 Easter Eggs?', h1: 'GTA 6 Easter Eggs',
@@ -46,11 +49,13 @@ module.exports = [
 },
 {
   slug: 'gta-6-patch-notes', q: 'Is There a GTA 6 Patch, and What Are the Known Issues?', h1: 'GTA 6 Patch Notes and Known Issues',
-  desc: 'GTA 6 got its first patch on November 23 with seven fixes. The current version, Rockstar Support fixes for audio desync and BuckMe, and reported crashes.',
+  desc: 'GTA 6 patch 01.003.000 landed November 30 with over a hundred fixes, from story blockers to crashes. Every version, Rockstar Support fixes and reported issues.',
   source: RS,
-  answer: [`<strong>One patch since launch.</strong> The current version is 01.002.002, out on November 23. Rockstar's notes list seven fixes: crashes, weather that stayed the same for long stretches, autosave, phone calls that never came through (story calls included), a Wanted Level you could not shake, the deadlift bar in the gym, and partners who kept the bags instead of handing them over for the fence. Nothing on frame rate. ${X(SUP('sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s'), 'Rockstar Support')}`,
-    `Rockstar has not announced the next update. On top of the patch, its support site answers the common problems. Those fixes come first below. After them, the problems players and the press report that Rockstar has not confirmed.`,
+  answer: [`<strong>Two patches since launch.</strong> The current version is 01.003.000, out on November 30 (1.0.3.0 on Xbox; Rockstar calls it Title Update 930.087.001). It is the big one: progress blockers in every chapter, story missions that never showed up, crashes, black screens, weather that stuck or raced, missing or out-of-sync audio, the GPS, the frame rate on Xbox after resuming the game, BuckMe interest, clothes vanishing from the wardrobe and stunt jumps that did not count, plus long lists for partners, NPCs, the cops, stores, vehicles and graphics. ${X(TU3, 'Rockstar Support')}`,
+    `The November 23 patch before it fixed seven problems: crashes, stuck weather, autosave, phone calls that never came through (story calls included), a Wanted Level you could not shake, the deadlift bar in the gym, and partners who kept the bags instead of handing them over for the fence. ${X(SUP('sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s'), 'Rockstar Support')}`,
+    `Rockstar has not announced the next update. On top of the patches, its support site answers the common problems. Those fixes come first below. After them, the problems players and the press report that Rockstar has not confirmed.`,
     { table: { title: 'Updates So Far', head: ['Version', 'Date', 'Download Size', 'Patch Notes'], rows: [
+      ['01.003.000', 'November 30, 2026', 'About 1.2 GB on PS5, about 2.3 GB on Xbox Series X|S', `Title Update 930.087.001, over a hundred fixes, ${X(TU3, 'Rockstar Support')}`],
       ['01.002.002', 'November 23, 2026', 'About 600 MB on PS5, about 1.6 GB on Xbox Series X|S', `Seven fixes, ${X(SUP('sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s'), 'Rockstar Support')}`],
       ['01.002.001', 'November 16, 2026', 'About 600 MB on PS5, about 1.6 GB on Xbox Series X|S', 'None published'],
       ['01.002.000', 'November 13, 2026', 'About 1.1 GB on PS5, about 2.2 GB on Xbox Series X|S', 'None published'],
@@ -59,20 +64,20 @@ module.exports = [
     { table: { title: 'Fixes From Rockstar Support', head: ['Problem', 'What Rockstar Says'], rows: [
       ['Audio out of sync on PS5', `Test with headphones in the DualSense, or a captured clip on another device. If those are in sync, the TV is the problem: switch on Game Mode and set Auto Low Latency Mode (ALLM) to Off under Settings, Screen and Video, Video Output. ${X(SUP('3ssEH8P4XHr2SSk2dlQR9a/troubleshooting-for-audio-desync-issues-on-playstation-5'), 'Rockstar Support')}`],
       ['Audio out of sync on Xbox Series X|S', `Same test. Then switch on the TV's Game Mode and tick Allow Auto Low-Latency Mode under Profile &amp; System, Settings, General, TV &amp; Display Options, Video Modes. Yes, the opposite of the PS5 advice. ${X(SUP('6yXGnSzFIH0vrhicfSCuyP/troubleshooting-audio-desync-issues-on-xbox-series-x-or-s'), 'Rockstar Support')}`],
-      ['BuckMe account is full', `Not a bug. Checking and Family Savings limits go up as the main story moves. Payments stuck on a full Checking account go through after the upgrade. ${X(SUP('5hSbxodEFeNbU1wARy1p4X/cannot-put-any-more-money-in-my-buckme-account-in-grand-theft-auto-vi'), 'Rockstar Support')}`],
+      ['BuckMe account is full', `Not a bug. Checking and Family Savings limits go up as the main story moves. Payments stuck on a full Checking account go through after the upgrade. Interest that stopped paying out on BuckMe balances was a real bug, fixed on November 30. ${X(SUP('5hSbxodEFeNbU1wARy1p4X/cannot-put-any-more-money-in-my-buckme-account-in-grand-theft-auto-vi'), 'Rockstar Support')}`],
       ['Console error codes', `Rockstar lists no GTA VI codes of its own and points to the ${X('https://www.playstation.com/support/error-codes/ps5/', 'PlayStation')} and ${X('https://support.xbox.com/help/errors/error-code-search-guide', 'Xbox')} error lookups. ${X(SUP('28kSeQ3zMV0PtXdGOoD8Jo/grand-theft-auto-vi-error-troubleshooting'), 'Rockstar Support')}`],
       ['Install or download stuck', `Rockstar sends you to the console makers' own install troubleshooting. ${X(SUP('3t8W3cKfObijZuwZuqT2eM/issues-installing-grand-theft-auto-vi'), 'Rockstar Support')}`],
     ] } },
     `Lost money or progress after a crash? The game autosaves mostly after bigger missions. Save by hand before you try anything risky. How saving works: ${L('/faq/gta-6-save-system', 'the save system')}.`],
   related: [
-    { q: 'How do you fix error CE-108255-1 on PS5?', html: 'Rockstar has not addressed it. Players report the crash, sometimes at the same point in the story. Some got past it by switching the PS5 resolution from Manual to 1080p; clearing the cache or reinstalling did not help others. If it keeps happening, PlayStation support is the next stop.', source: 'Reported by players and the press', badge: 'Reported' },
-    { q: 'Does GTA 6 crash on Xbox?', html: 'Some Xbox Series X players report repeated crashes, in the prologue or after 15 to 20 minutes. No common cause has turned up. The November 23 patch fixed several crashes, but Rockstar has not said which.', source: 'Reported by players and the press', badge: 'Reported' },
-    { q: 'Why does GTA 6 drop frames?', html: 'On a base PS5 and on Xbox Series S the frame rate dips under 30 in busy scenes. That is how the game runs on that hardware, not a bug, and no fix has been promised.', source: 'Digital Foundry', badge: 'Reported' },
+    { q: 'How do you fix error CE-108255-1 on PS5?', html: 'Rockstar has not addressed it by name. The November 30 patch fixed a long list of crashes and black screens without naming error codes, so update first. Players report the crash, sometimes at the same point in the story. Some got past it by switching the PS5 resolution from Manual to 1080p; clearing the cache or reinstalling did not help others. If it keeps happening, PlayStation support is the next stop.', source: 'Reported by players and the press', badge: 'Reported' },
+    { q: 'Does GTA 6 crash on Xbox?', html: 'Some Xbox Series X players report repeated crashes, in the prologue or after 15 to 20 minutes. No common cause has turned up. The November 23 and November 30 patches both fixed crashes, but Rockstar has not said which.', source: 'Reported by players and the press', badge: 'Reported' },
+    { q: 'Why does GTA 6 drop frames?', html: `On a base PS5 and on Xbox Series S the frame rate dips under 30 in busy scenes. That is how the game runs on that hardware, not a bug, and no fix has been promised. The November 30 patch fixed one Xbox frame rate bug, after resuming the game, per ${X(TU3, 'Rockstar Support')}.`, source: 'Digital Foundry', badge: 'Reported' },
     { q: 'When is the next GTA 6 update?', html: 'Rockstar has not said. Version numbers going around for the next patch have no Rockstar source behind them.', source: RS },
   ],
   more: ['gta-6-save-system', 'how-long-will-gta-6-take-to-download', 'what-time-does-gta-6-unlock'],
-  card: { label: 'Current Version', big: '01.002.002', sub: 'Seven fixes, November 23' },
-  intel: [OUT],
-  index: { section: 'gameplay', q: 'Is there a GTA 6 patch?', short: 'Yes, one since launch: 01.002.002 on November 23, with seven fixes from Rockstar (crashes, autosave, phone calls, Wanted Level and more). Rockstar Support also covers audio desync, BuckMe limits, error codes and install problems.' },
+  card: { label: 'Current Version', big: '01.003.000', sub: 'Over a hundred fixes, November 30' },
+  intel: [['/news/gta-6-second-patch-01-003-000', 'GTA 6 Patch 01.003.000: Story Blockers Gone'], OUT],
+  index: { section: 'gameplay', q: 'Is there a GTA 6 patch?', short: 'Yes, two since launch. The latest, 01.003.000 on November 30, fixes progress blockers in every chapter, crashes, black screens, weather, GPS and much more. Rockstar Support also covers audio desync, BuckMe limits, error codes and install problems.' },
 },
 ];

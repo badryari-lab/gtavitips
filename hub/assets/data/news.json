@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "url": "/news/gta-6-second-patch-01-003-000",
+      "title": "GTA 6 Patch 01.003.000: Story Blockers Gone",
+      "date": "November 30, 2026",
+      "badge": "Rockstar",
+      "badgeClass": "badge--official",
+      "cat": "rockstar",
+      "deck": "Rockstar's second update since launch landed on November 30, and this one is big. Progress blockers in every chapter, story missions that never showed up, crashes and black screens are fixed, along with over a hundred smaller problems. The frame rate gets one fix, on Xbox.",
+      "image": "/assets/images/lucia-caminos-gta-6-character-04.jpg",
+      "imageAlt": "Lucia Caminos holding a pistol in the dark, a man aiming a gun behind her, in official GTA 6 imagery",
+      "imagePosition": "center 30%",
+      "thumb": "FIX",
+      "featured": false
+    },
+    {
       "url": "/news/gta-6-first-patch-01-002-002",
       "title": "GTA 6 Gets Its First Real Patch",
       "date": "November 28, 2026",

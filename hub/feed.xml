@@ -6,7 +6,14 @@
     <atom:link href="https://gtavitips.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>GTA 6 news and intel from official Rockstar sources. Characters, vehicles, locations, and everything moving in Leonida.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>GTA 6 Patch 01.003.000: Story Blockers Gone</title>
+      <link>https://gtavitips.com/news/gta-6-second-patch-01-003-000</link>
+      <guid isPermaLink="true">https://gtavitips.com/news/gta-6-second-patch-01-003-000</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+      <description>Rockstar's second update since launch landed on November 30, and this one is big. Progress blockers in every chapter, story missions that never showed up, crashes and black screens are fixed, along with over a hundred smaller problems. The frame rate gets one fix, on Xbox.</description>
+    </item>
     <item>
       <title>GTA 6 Gets Its First Real Patch</title>
       <link>https://gtavitips.com/news/gta-6-first-patch-01-002-002</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://gtavitips.com/news/strauss-zelnick-gta-6-expectations-terrifying</guid>
       <pubDate>Fri, 01 May 2026 12:00:00 +0000</pubDate>
       <description>Take-Two's CEO on record. The expectations are unlike anything they have seen. His exact words.</description>
-    </item>
-    <item>
-      <title>The Brands of Vice City: In-World Commerce as World Building</title>
-      <link>https://gtavitips.com/news/brands-of-vice-city</link>
-      <guid isPermaLink="true">https://gtavitips.com/news/brands-of-vice-city</guid>
-      <pubDate>Wed, 01 Apr 2026 12:00:00 +0000</pubDate>
-      <description>50 confirmed brands. Every product category. The brand ecosystem is Vice City's self-portrait. Here is what it says.</description>
     </item>
   </channel>
 </rss>
