@@ -6,7 +6,7 @@
     "Duval"
   ],
   "seo": {
-    "title": "Jason Duval | GTA 6 Character Profile | GTAVITIPS",
+    "title": "Jason Duval in GTA 6: Who He Is and How He Plays | GTAVITIPS",
     "description": "Jason Duval in GTA 6: army past, Keys jobs for Brian Heder, how he fights and levels up, and his story arc with the spoilers behind a click.",
     "ogDescription": "Jason Duval in GTA 6: army past, Keys jobs for Brian Heder, how he fights and levels up, and his story arc with the spoilers behind a click.",
     "ogImage": "https://gtavitips.com/assets/images/jason-duval-gta-6-character-01.jpg",

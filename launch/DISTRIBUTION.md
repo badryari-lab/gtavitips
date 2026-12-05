@@ -48,6 +48,48 @@ Do not buy links or trade links. The 2026 report lists this as a penalty risk.
 **Rumor check (post after a rumor thread, as a reply and not as a new post):**
 > Fair question. I keep a list of the big rumors with what is confirmed, reported or still unverified: [link]. This one is currently marked [status].
 
+## Post-launch round (Dec 5 2026)
+
+GSC on Dec 5: still **0 external links**, 10 clicks in 28 days, 228 of 618 URLs indexed. Google has found pages like `/faq/gta-6-safe-codes` but never crawled them. With no outside links the domain gets very little crawl attention, so this kit is now the most important SEO task, ahead of any new page. The pre-launch drafts above are out of date: skip them.
+
+**Pages worth linking to now** (things people actually ask about in threads, where one link answers better than a wall of text):
+
+| Page | The thread it answers |
+|---|---|
+| `/map/interactive` | "Is there a map with everything on it?" The one asset no other small site has. Best link we own. |
+| `/faq/gta-6-tyrone-drug-labs` | "Where are all of Tyrone's labs?" Table per neighborhood. |
+| `/faq/gta-6-randys-wish-list` | "Which cars does Randy want?" |
+| `/faq/gta-6-safe-codes` | "What's the code for the safe at X?" |
+| `/faq/gta-6-patch-notes` | "What did the last update fix?" Living table, one row per title update. |
+| `/gameplay/activities/hunting` | Target Decks by number, unique animals. |
+| `/faq/gta-6-trophy-guide`, `/faq/gta-6-100-percent-completion` | Completionist threads. |
+| `/story` | "What chapter is X in?" (spoiler blocks keep it safe to link) |
+
+**Drafts** (plain voice, say it's your own site, one link, reply in an existing thread rather than a new post):
+
+**Interactive map (r/GTA6, as a post if the rules allow showcase posts, else as a reply to a "map" thread):**
+> I've been building an interactive map of Leonida since launch: stores, garages, fences, collectibles and a lot more, all on one map you can filter. It's free: [link]. It's my own site, so if you spot a pin in the wrong place, tell me and I'll fix it.
+
+**Tyrone's labs (reply when someone asks where the labs are):**
+> All twenty are in Vice City. I keep a table per neighborhood here: [link]. Own site, corrections welcome.
+
+**Randy's Wish List (reply):**
+> The full list of cars Randy asks for is here: [link]. My site, tell me if one is off.
+
+**Patch notes (reply in the thread about a new title update, only after the page has the new row):**
+> Rockstar's notes for this one are on their Support site. I also keep a running table of every update so far and what each one fixed: [link].
+
+**Stills offer (email or DM to GTA wikis and creators Badr follows; never a mass mailing):**
+> Hi, I run gtavitips.com. I capture my own GTA VI footage on PS5 and have clean, HUD-free stills of vehicles and places. If they're useful for your wiki or videos, you're welcome to use them with a credit link to the site. Happy to send specific ones.
+
+**Weekly rhythm (about 20 minutes):** two or three helpful replies in r/GTA6 or Discord where one of the pages above is the answer, plus one wiki citation where policy allows. Ten real links from GTA communities do more than a hundred new pages.
+
+**Log every post** below (date, place, URL, page linked) so we can match it against GSC's Links report, which lags a few weeks.
+
+| Date | Where | Post URL | Page linked |
+|---|---|---|---|
+| | | | |
+
 ## Rules for every post
 
 - Say it is your own site.

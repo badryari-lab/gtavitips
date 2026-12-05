@@ -55,7 +55,7 @@ module.exports = [
   index: { section: 'the-world', q: 'How big is the Leonida map?', short: 'About twice the size of GTA 5\'s map, says Rockstar\'s Aaron Garbut, and nearly as big as GTA IV, GTA V and Red Dead Redemption 2 combined. Rockstar has not given a figure in square miles.', source: 'Aaron Garbut (Rockstar) to Game Informer and Edge' },
 },
 {
-  slug: 'can-i-transfer-my-gta-online-character', q: 'Can I Transfer My GTA Online Character to GTA 6?', h1: 'Can I Transfer My GTA Online Character?',
+  slug: 'can-i-transfer-my-gta-online-character', title: 'GTA Online Character Transfer to GTA 6: Can You? | GTAVITIPS', q: 'Can I Transfer My GTA Online Character to GTA 6?', h1: 'Can I Transfer My GTA Online Character?',
   desc: 'Not confirmed. GTA 6 launched without an online mode, and Rockstar has not said whether GTA Online characters, money or progress carry over to one.',
   source: 'Rockstar; Take-Two, November 9, 2026',
   answer: ['<strong>Not confirmed.</strong> GTA 6 launched on November 19, 2026 as a single-player game, with no online mode. Rockstar has not said when one comes, or whether GTA Online characters or progress will carry over to it.',

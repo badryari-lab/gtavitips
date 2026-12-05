@@ -228,6 +228,15 @@
 /gameplay/vehicles/maibatsu-penumbra              /gameplay/vehicles/maibatsu-97-penumbra-ff          301
 /gameplay/vehicles/speedophile-seashark           /gameplay/vehicles/seashark-hydroblast              301
 
+# SEO scan Dec 5 2026: pre-launch roundups fold into their hubs
+/news/every-confirmed-character-in-gta-6            /gameplay/characters              301
+/news/every-confirmed-gang-and-faction-in-gta-6     /gameplay/gangs-and-factions      301
+/news/animals-of-leonida                            /gameplay/animals                 301
+/news/weapons-of-leonida                            /gameplay/weapons                 301
+/news/vehicle-roster-vice-city                      /gameplay/vehicles                301
+/news/brands-of-vice-city                           /gameplay/brands                  301
+/news/gtavitips-interactive-leonida-map             /map                              301
+
 # --- Dynamic (splat) rules: keep at the very bottom. Cloudflare counts every rule after the first dynamic one as dynamic (limit 100). ---
 /gameplay/character/*                     /gameplay/characters/:splat               301
 /gameplay/vehicle/*                       /gameplay/vehicles/:splat                 301

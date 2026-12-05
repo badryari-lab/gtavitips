@@ -21,7 +21,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:ital,wght@0,400;0,600;0,700;1,600&family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpolygon points='0,0 48,0 64,15 64,64 0,64' fill='%23a8341f'/%3E%3Ctext x='30' y='44' font-family='Arial,sans-serif' font-size='28' font-weight='900' fill='%23ece4d3' text-anchor='middle'%3EVI%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is There a GTA 6 Patch, and What Are the Known Issues?","acceptedAnswer":{"@type":"Answer","text":"Two patches since launch. The current version is 01.003.000, out on November 30 (1.0.3.0 on Xbox; Rockstar calls it Title Update 930.087.001). It is the big one: progress blockers in every chapter, story missions that never showed up, crashes, black screens, weather that stuck or raced, missing or out-of-sync audio, the GPS, the frame rate on Xbox after resuming the game, BuckMe interest, clothes vanishing from the wardrobe and stunt jumps that did not count, plus long lists for partners, NPCs, the cops, stores, vehicles and graphics. Rockstar Support The November 23 patch before it fixed seven problems: crashes, stuck weather, autosave, phone calls that never came through (story calls included), a Wanted Level you could not shake, the deadlift bar in the gym, and partners who kept the bags instead of handing them over for the fence. Rockstar Support Rockstar has not announced the next update. On top of the patches, its support site answers the common problems. Those fixes come first below. After them, the problems players and the press report that Rockstar has not confirmed. Download sizes come from players and the press, not from Rockstar. Lost money or progress after a crash? The game autosaves mostly after bigger missions. Save by hand before you try anything risky. How saving works: the save system."}},{"@type":"Question","name":"How do you fix error CE-108255-1 on PS5?","acceptedAnswer":{"@type":"Answer","text":"Rockstar has not addressed it by name. The November 30 patch fixed a long list of crashes and black screens without naming error codes, so update first. Players report the crash, sometimes at the same point in the story. Some got past it by switching the PS5 resolution from Manual to 1080p; clearing the cache or reinstalling did not help others. If it keeps happening, PlayStation support is the next stop."}},{"@type":"Question","name":"Does GTA 6 crash on Xbox?","acceptedAnswer":{"@type":"Answer","text":"Some Xbox Series X players report repeated crashes, in the prologue or after 15 to 20 minutes. No common cause has turned up. The November 23 and November 30 patches both fixed crashes, but Rockstar has not said which."}},{"@type":"Question","name":"Why does GTA 6 drop frames?","acceptedAnswer":{"@type":"Answer","text":"On a base PS5 and on Xbox Series S the frame rate dips under 30 in busy scenes. That is how the game runs on that hardware, not a bug, and no fix has been promised. The November 30 patch fixed one Xbox frame rate bug, after resuming the game, per Rockstar Support."}},{"@type":"Question","name":"When is the next GTA 6 update?","acceptedAnswer":{"@type":"Answer","text":"Rockstar has not said. Version numbers going around for the next patch have no Rockstar source behind them."}}]}
   </script>
@@ -40,7 +41,7 @@
     .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 200; height: var(--nav-h); display: flex; align-items: center; background: rgba(11,10,8,.95); backdrop-filter: blur(20px); border-bottom: 1px solid var(--border-b); }
     .nav__inner { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 28px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
     .nav__logo { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--t1); flex-shrink: 0; }
-    .nav__logo-badge { width: 30px; height: 30px; background: var(--pink); color: var(--paper); clip-path: polygon(0 0, 78% 0, 100% 24%, 100% 100%, 0 100%); transform: rotate(-3deg); display: flex; align-items: center; justify-content: center; font-family: 'Anton', sans-serif; font-size: 13px; font-weight: 400; letter-spacing: 0; }
+    .nav__logo-plate { display: block; width: 84px; height: 44px; }
     .nav__links { display: flex; align-items: center; gap: 2px; list-style: none; }
     .nav__links a { padding: 5px 13px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .07em; color: var(--t2); border-radius: 99px; transition: color .18s, background .18s; }
     .nav__links a:hover { color: var(--t1); background: rgba(255,255,255,.05); }
@@ -168,7 +169,7 @@
     .footer__inner { display: grid; grid-template-columns: 1.8fr 1fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 44px; }
     .footer__brand { display: flex; flex-direction: column; gap: 12px; }
     .footer__brand-logo { display: flex; align-items: center; gap: 9px; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--t1); }
-    .footer__brand-badge { width: 28px; height: 28px; background: var(--pink); color: var(--paper); clip-path: polygon(0 0, 78% 0, 100% 24%, 100% 100%, 0 100%); transform: rotate(-3deg); display: flex; align-items: center; justify-content: center; font-family: 'Anton', sans-serif; font-size: 12px; font-weight: 400; }
+    .footer__brand-plate { display: block; width: 69px; height: 36px; }
     .footer__brand-desc { font-size: 13px; color: var(--t3); line-height: 1.7; }
     .footer__col-head { font-family: 'Courier Prime', monospace; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; color: var(--t2); margin-bottom: 14px; }
     .footer__links { list-style: none; display: flex; flex-direction: column; gap: 8px; }
@@ -211,8 +212,7 @@
   <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
     <div class="nav__inner">
       <a href="/" class="nav__logo" aria-label="GTAVITIPS home">
-        <div class="nav__logo-badge" aria-hidden="true">VI</div>
-        GTAVITIPS
+        <img class="nav__logo-plate" src="/assets/brand/logo-nav.svg" alt="" width="84" height="44">
       </a>
       <ul class="nav__links" role="list">
         <li><a href="/news">News</a></li>
@@ -419,7 +419,7 @@
     <div class="wrap">
       <div class="footer__inner">
         <div class="footer__brand">
-          <div class="footer__brand-logo"><div class="footer__brand-badge" aria-hidden="true">VI</div>GTAVITIPS</div>
+          <div class="footer__brand-logo"><img class="footer__brand-plate" src="/assets/brand/logo-nav.svg" alt="GTAVITIPS" width="69" height="36"></div>
           <p class="footer__brand-desc">The intel database for GTA 6. You picked the wrong house, fool!</p>
         </div>
         <div><div class="footer__col-head">Database</div><ul class="footer__links"><li><a href="/gameplay/activities">Activities</a></li><li><a href="/gameplay/animals">Animals</a></li><li><a href="/gameplay/brands">Brands</a></li><li><a href="/gameplay/characters">Characters</a></li><li><a href="/gameplay/collectibles">Collectibles</a></li><li><a href="/gameplay/gangs-and-factions">Factions</a></li><li><a href="/gameplay/locations">Locations</a></li><li><a href="/gameplay/vehicles">Vehicles</a></li><li><a href="/gameplay/weapons">Weapons</a></li></ul></div>

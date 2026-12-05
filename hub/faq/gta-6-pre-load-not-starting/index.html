@@ -21,7 +21,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:ital,wght@0,400;0,600;0,700;1,600&family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpolygon points='0,0 48,0 64,15 64,64 0,64' fill='%23a8341f'/%3E%3Ctext x='30' y='44' font-family='Arial,sans-serif' font-size='28' font-weight='900' fill='%23ece4d3' text-anchor='middle'%3EVI%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"GTA 6 Pre-Load Not Starting? What to Check","acceptedAnswer":{"@type":"Answer","text":"Check the clock first. The pre-load cannot start before November 10: at midnight local time on PS5, and at 12 a.m. GMT on Xbox Series X|S, which is the evening of November 9 in the Americas.After that, the usual causes are too little storage, a console that is not set to download in Rest Mode or Sleep, the wrong account, or a download that is paused. Work through the list below in this order."}},{"@type":"Question","name":"Has the pre-load window opened for me?","acceptedAnswer":{"@type":"Answer","text":"PS5 opens at midnight local time on November 10. Xbox Series X|S opens at 12 a.m. GMT on November 10: 7 p.m. Eastern and 4 p.m. Pacific on November 9, 1 a.m. Central European Time on November 10."}},{"@type":"Question","name":"Do I have enough storage?","acceptedAnswer":{"@type":"Answer","text":"The pre-load needs up to 212 GB. A download that does not fit waits instead of shrinking. Use the storage checker, and free up more than 212 GB."}},{"@type":"Question","name":"Am I on the right account?","acceptedAnswer":{"@type":"Answer","text":"Sign in to the account that was used to pre-order the game, or to redeem the boxed code. PlayStation codes only work on accounts registered in the matching region set."}},{"@type":"Question","name":"PS5: it shows in Downloads but does not move.","acceptedAnswer":{"@type":"Answer","text":"Open Downloads/Uploads from the control center, select the GTAVI download, select Pause, then Resume. If that fails, select Cancel and Delete, go back to Game Library, select GTAVI and enable auto-download again."}},{"@type":"Question","name":"PS5: what else should I check?","acceptedAnswer":{"@type":"Answer","text":"That the console is connected to the internet, that the system software is up to date, and that there is enough storage space. To start manually, open Game Library, select your pre-ordered game, select the timer, and choose the download option."}},{"@type":"Question","name":"Xbox: why is nothing installing?","acceptedAnswer":{"@type":"Answer","text":"Microsoft lists four conditions: the console is set as your home console, it is on or in Sleep mode, it is connected to the Xbox network, and there is enough storage. Also check that Keep my games and apps up to date is on."}},{"@type":"Question","name":"It is slow, not stuck.","acceptedAnswer":{"@type":"Answer","text":"A new download of up to 212 GB opens to many players at the same moment. A slow start is not always a fault on your side. The download time calculator shows what to expect at your speed."}}]}
   </script>
@@ -40,7 +41,7 @@
     .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 200; height: var(--nav-h); display: flex; align-items: center; background: rgba(11,10,8,.95); backdrop-filter: blur(20px); border-bottom: 1px solid var(--border-b); }
     .nav__inner { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 28px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
     .nav__logo { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--t1); flex-shrink: 0; }
-    .nav__logo-badge { width: 30px; height: 30px; background: var(--pink); color: var(--paper); clip-path: polygon(0 0, 78% 0, 100% 24%, 100% 100%, 0 100%); transform: rotate(-3deg); display: flex; align-items: center; justify-content: center; font-family: 'Anton', sans-serif; font-size: 13px; font-weight: 400; letter-spacing: 0; }
+    .nav__logo-plate { display: block; width: 84px; height: 44px; }
     .nav__links { display: flex; align-items: center; gap: 2px; list-style: none; }
     .nav__links a { padding: 5px 13px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .07em; color: var(--t2); border-radius: 99px; transition: color .18s, background .18s; }
     .nav__links a:hover { color: var(--t1); background: rgba(255,255,255,.05); }
@@ -168,7 +169,7 @@
     .footer__inner { display: grid; grid-template-columns: 1.8fr 1fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 44px; }
     .footer__brand { display: flex; flex-direction: column; gap: 12px; }
     .footer__brand-logo { display: flex; align-items: center; gap: 9px; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--t1); }
-    .footer__brand-badge { width: 28px; height: 28px; background: var(--pink); color: var(--paper); clip-path: polygon(0 0, 78% 0, 100% 24%, 100% 100%, 0 100%); transform: rotate(-3deg); display: flex; align-items: center; justify-content: center; font-family: 'Anton', sans-serif; font-size: 12px; font-weight: 400; }
+    .footer__brand-plate { display: block; width: 69px; height: 36px; }
     .footer__brand-desc { font-size: 13px; color: var(--t3); line-height: 1.7; }
     .footer__col-head { font-family: 'Courier Prime', monospace; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; color: var(--t2); margin-bottom: 14px; }
     .footer__links { list-style: none; display: flex; flex-direction: column; gap: 8px; }
@@ -207,8 +208,7 @@
   <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
     <div class="nav__inner">
       <a href="/" class="nav__logo" aria-label="GTAVITIPS home">
-        <div class="nav__logo-badge" aria-hidden="true">VI</div>
-        GTAVITIPS
+        <img class="nav__logo-plate" src="/assets/brand/logo-nav.svg" alt="" width="84" height="44">
       </a>
       <ul class="nav__links" role="list">
         <li><a href="/news">News</a></li>
@@ -421,7 +421,7 @@
     <div class="wrap">
       <div class="footer__inner">
         <div class="footer__brand">
-          <div class="footer__brand-logo"><div class="footer__brand-badge" aria-hidden="true">VI</div>GTAVITIPS</div>
+          <div class="footer__brand-logo"><img class="footer__brand-plate" src="/assets/brand/logo-nav.svg" alt="GTAVITIPS" width="69" height="36"></div>
           <p class="footer__brand-desc">The intel database for GTA 6. You picked the wrong house, fool!</p>
         </div>
         <div><div class="footer__col-head">Database</div><ul class="footer__links"><li><a href="/gameplay/activities">Activities</a></li><li><a href="/gameplay/animals">Animals</a></li><li><a href="/gameplay/brands">Brands</a></li><li><a href="/gameplay/characters">Characters</a></li><li><a href="/gameplay/collectibles">Collectibles</a></li><li><a href="/gameplay/gangs-and-factions">Factions</a></li><li><a href="/gameplay/locations">Locations</a></li><li><a href="/gameplay/vehicles">Vehicles</a></li><li><a href="/gameplay/weapons">Weapons</a></li></ul></div>

@@ -4,13 +4,12 @@
     "Ponsonbys"
   ],
   "seo": {
-    "title": "Ponsonbys | GTA 6 Brand Profile | GTAVITIPS",
-    "description": "Ponsonbys in GTA 6. The premium menswear label of Leonida. Where the suit comes from.",
-    "ogDescription": "Ponsonbys in GTA 6. The premium menswear label of Leonida. Where the suit comes from.",
-    "jsonLdHeadline": "Ponsonbys - GTA 6 Brand Profile",
-    "jsonLdDescription": "Ponsonbys in GTA 6. The premium menswear label of Leonida. Where the suit comes from.",
-    "dateModified": "2026-02-01",
-    "noindex": true
+    "title": "Ponsonbys in GTA 6: Is There a Store? | GTAVITIPS",
+    "description": "No Ponsonbys store in GTA 6. Leonida has no branch of the suit label, so formal wear in Vice City comes from Ferruccio Tucci and Nola instead.",
+    "ogDescription": "No Ponsonbys store in GTA 6. Leonida has no branch of the suit label, so formal wear in Vice City comes from Ferruccio Tucci and Nola instead.",
+    "jsonLdHeadline": "Ponsonbys in GTA 6: Is There a Store?",
+    "jsonLdDescription": "No Ponsonbys store in GTA 6. Leonida has no branch of the suit label, so formal wear in Vice City comes from Ferruccio Tucci and Nola instead.",
+    "dateModified": "2026-12-05"
   },
   "heroBadge": "Luxury Fashion Industry",
   "heroSlogan": "Dressed for Whatever This Is.",
@@ -18,18 +17,12 @@
   "statBlock": [
     {
       "key": "Product Range",
-      "value": "Premium Menswear",
-      "sub": "Suits, shirts, outerwear. The wardrobe for the man in Vice City who needs to look like the meeting was not a surprise."
+      "value": "Premium Menswear"
     },
     {
-      "key": "Price Position",
-      "value": "Premium Accessible",
-      "sub": "Below Didier Sachs. Above ZIP by a meaningful margin. The territory where clothes become a considered purchase."
-    },
-    {
-      "key": "Clientele",
-      "value": "[Vice City](/gameplay/locations/vice-city) Professional",
-      "sub": "Lawyers, real estate people, people whose job title requires a suit and whose income supports Ponsonbys."
+      "key": "In Leonida",
+      "value": "No store",
+      "sub": "Not among the clothing and shoe stores on the map. For a suit, try [Ferruccio Tucci or Nola](/gameplay/locations/clothing-stores)."
     },
     {
       "key": "Real-World Parody",
@@ -107,11 +100,10 @@
         }
       ]
     }
-  ]
+  ],
+  "statSource": "GTA VI, in-game map"
 }
 ---
-Ponsonbys is the suit store in [Vice City](/gameplay/locations/vice-city) for the person who needs a suit and wants the suit to do some work before they start talking. The price is above what most people spend on clothing. The quality justifies the price well enough that the conversation about value ends quickly.
+If you knew Ponsonbys in Los Santos, the name won't get you anywhere here. **Leonida has no Ponsonbys store.** Nothing on the Ocean Beach strip, nothing in Downtown, nothing on the map under Style.
 
-The Vice City flagship is on the [Ocean Beach](/gameplay/locations/ocean-beach) commercial strip between a jewelry store and a hotel lobby entrance. The window display changes seasonally. The interior is wood and soft lighting. **The purchase feels like a transaction that both parties take seriously.**
-
-The protagonist will visit Ponsonbys for specific missions and specific situations. The heist preparation scene. The meeting with someone who judges by appearance before anything else. The occasion where turning up in SubUrban would communicate the wrong thing. Ponsonbys handles all of these without requiring the player to think about it.
+Suits still exist. Formal wear in [Vice City](/gameplay/locations/vice-city) comes from **Ferruccio Tucci** and **Nola**, a handful of branches each, most of them on Ocean Beach and in the Decor District. Every rack in the state, county by county, is on [Clothing Stores](/gameplay/locations/clothing-stores).

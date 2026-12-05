@@ -74,7 +74,7 @@ ${ind}  <div class="spoiler__body">${sp.table ? renderTable(sp.table, ind + '   
 ${ind}</details>`;
 
 for (const s of specs) {
-  const url = `https://gtavitips.com/faq/${s.slug}`, title = `${s.h1} | GTA 6 FAQ | GTAVITIPS`;
+  const url = `https://gtavitips.com/faq/${s.slug}`, title = s.title || `${s.h1} | GTA 6 FAQ | GTAVITIPS`;
   if (s.desc.length > 160) problems.push(`${s.slug}: description ${s.desc.length} chars`);
   if (title.length > 70) problems.push(`${s.slug}: title ${title.length} chars`);
   const allText = JSON.stringify(s);

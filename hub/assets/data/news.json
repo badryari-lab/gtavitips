@@ -261,19 +261,6 @@
       "featured": false
     },
     {
-      "url": "/news/brands-of-vice-city",
-      "title": "The Brands of Vice City: In-World Commerce as World Building",
-      "date": "April 2026",
-      "badge": "Deep Dive",
-      "badgeClass": "badge--deepdive",
-      "cat": "deep-dive",
-      "deck": "50 confirmed brands. Every product category. The brand ecosystem is Vice City's self-portrait. Here is what it says.",
-      "image": "/assets/images/cal-hampton-gta-6-character-03.jpg",
-      "imageAlt": "Cal Hampton in GTA 6",
-      "thumb": "VC",
-      "featured": false
-    },
-    {
       "url": "/news/gta-6-criminal-economy-vice-city",
       "title": "The Criminal Economy of Vice City: How It Works",
       "date": "April 2026",
@@ -339,19 +326,6 @@
       "featured": false
     },
     {
-      "url": "/news/gtavitips-interactive-leonida-map",
-      "title": "The Interactive Leonida Map: What We Are Building",
-      "date": "April 2026",
-      "badge": "GTAVITIPS",
-      "badgeClass": "badge--gtavitips",
-      "cat": "gtavitips",
-      "deck": "Targeting launch day. Confirmed locations now, full in-game coordinates at launch. Database-integrated and mobile-ready.",
-      "image": "/assets/images/mount-kalaga-national-park-gta-6-location-06.jpg",
-      "imageAlt": "Mount Kalaga National Park in GTA 6",
-      "thumb": "MAP",
-      "featured": false
-    },
-    {
       "url": "/news/gtavitips-launch-day-plan",
       "title": "GTAVITIPS on November 19: The Launch Day Plan",
       "date": "April 2026",
@@ -391,19 +365,6 @@
       "featured": false
     },
     {
-      "url": "/news/vehicle-roster-vice-city",
-      "title": "The GTA 6 Vehicle Roster: What It Says About Vice City",
-      "date": "April 2026",
-      "badge": "Deep Dive",
-      "badgeClass": "badge--deepdive",
-      "cat": "deep-dive",
-      "deck": "80+ confirmed vehicles across every category. The fleet is not a menu of fast cars. It is the transport infrastructure of a functioning state.",
-      "image": "/assets/images/ambrosia-gta-6-location-01.jpg",
-      "imageAlt": "Ambrosia location in GTA 6",
-      "thumb": "VEH",
-      "featured": false
-    },
-    {
       "url": "/news/vice-city-1986-vs-2026",
       "title": "Vice City Then and Now: 1986 to 2026",
       "date": "April 2026",
@@ -428,58 +389,6 @@
       "imageAlt": "VCSO faction in GTA 6",
       "thumb": "★★",
       "featured": false
-    },
-    {
-      "url": "/news/every-confirmed-character-in-gta-6",
-      "title": "Every Confirmed Character in GTA 6",
-      "date": "July 2026",
-      "badge": "Deep Dive",
-      "badgeClass": "badge--deepdive",
-      "cat": "deep-dive",
-      "deck": "16 confirmed characters across three tiers. Protagonists, underworld connections, and the public figures who make Vice City feel occupied.",
-      "image": "/assets/images/characters-index-gta-6.jpg",
-      "imageAlt": "GTA 6 character roster",
-      "thumb": "CAST",
-      "featured": false
-    },
-    {
-      "url": "/news/weapons-of-leonida",
-      "title": "Weapons of Leonida: The Confirmed Arsenal",
-      "date": "April 2026",
-      "badge": "Deep Dive",
-      "badgeClass": "badge--deepdive",
-      "cat": "deep-dive",
-      "deck": "25 confirmed weapons. One for every environment in Leonida. The spear gun is confirmed. Here is what the full arsenal says about the game.",
-      "image": "/assets/images/raul-bautista-gta-6-character-02.jpg",
-      "imageAlt": "Raul Bautista in GTA 6",
-      "thumb": "ARM",
-      "featured": false
-    },
-    {
-      "url": "/news/animals-of-leonida",
-      "title": "The Animals of Leonida: Every Confirmed Species",
-      "date": "March 2026",
-      "badge": "Deep Dive",
-      "badgeClass": "badge--deepdive",
-      "cat": "deep-dive",
-      "deck": "32 confirmed species. Three apex predators. One cryptid. The Leonida wildlife roster is the most ecologically precise in the series.",
-      "image": "/assets/images/mount-kalaga-national-park-gta-6-location-05.jpg",
-      "imageAlt": "Mount Kalaga National Park in GTA 6",
-      "thumb": "ECO",
-      "featured": false
-    },
-    {
-      "url": "/news/every-confirmed-gang-and-faction-in-gta-6",
-      "title": "Every Confirmed Gang and Faction in GTA 6",
-      "date": "March 2026",
-      "badge": "Deep Dive",
-      "badgeClass": "badge--deepdive",
-      "cat": "deep-dive",
-      "deck": "Twenty factions. Six categories. One state. This is the full picture of who runs what in Leonida. The criminal crews, the law, the private sector.",
-      "image": "/assets/images/gangs-and-factions-index-gta-6.jpg",
-      "imageAlt": "Gangs and factions in GTA 6",
-      "thumb": "LC",
-      "featured": true
     },
     {
       "url": "/news/gta-6-official-announcements-log",

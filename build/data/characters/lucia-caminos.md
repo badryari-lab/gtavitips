@@ -6,7 +6,7 @@
     "Caminos"
   ],
   "seo": {
-    "title": "Lucia Caminos | GTA 6 Character Profile | GTAVITIPS",
+    "title": "Lucia Caminos in GTA 6: Who She Is and How She Plays | GTAVITIPS",
     "description": "Lucia Caminos in GTA 6: Liberty City fighter fresh out of Leonida Penitentiary, how she plays, and her story arc with the spoilers behind a click.",
     "ogDescription": "Lucia Caminos in GTA 6: Liberty City fighter fresh out of Leonida Penitentiary, how she plays, and her story arc with the spoilers behind a click.",
     "ogImage": "https://gtavitips.com/assets/images/lucia-caminos-gta-6-character-01.jpg",
