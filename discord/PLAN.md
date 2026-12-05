@@ -134,7 +134,7 @@ Niemand krijgt `@everyone`-pings, die lopen allemaal via opt-in rollen. Dat is d
 ## 6. Branding
 
 - **Naam:** `GTAVITIPS`
-- **Icoon:** het VI-ticket-merk (`vi-logo.svg`), coral op donker. **Geen** Rockstar- of GTA-logo's (trademark).
+- **Icoon:** het kentekenmerk, de vierkante favicon-versie met alleen VI (`hub/assets/brand/favicon.svg`, als PNG exporteren). Niet de brede plaat met "GTA" erop, en **geen** Rockstar- of GTA-logo's (trademark).
 - **Rolkleuren** uit het palet: Boss `#e0785f` (coral), Moderator `#4a9e93` (teal), Informant `#d19a3d` (amber), Creator `#3ea35f` (green).
 - **Banner/invite-splash** vereisen Server Boost-niveaus, die komen later.
 - **Vanity-URL** (`discord.gg/gtavitips`) vereist boost-niveau 3. Tot die tijd een permanente invite.
